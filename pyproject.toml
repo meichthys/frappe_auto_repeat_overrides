@@ -1,0 +1,17 @@
+[project]
+name = "auto_repeat_field_overrides"
+version = "0.1.0"
+authors = [
+    { name = "Auto Repeat Field Overrides Contributors", email = "noreply@example.com" }
+]
+description = "Per-field overrides for Auto Repeat documents (static values, relative date offsets, Jinja)"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.flit.module]
+name = "auto_repeat_field_overrides"
